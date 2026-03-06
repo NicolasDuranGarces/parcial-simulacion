@@ -70,3 +70,4 @@ Luego puedes navegar desde la barra lateral.
   - Actualizacion horaria: `C(t+1)=C(t)*(1-k)`.
   - `k ~ Normal(mu, sigma)` truncada a `[0,1]` para mantener valores fisicos.
   - Horizonte por defecto: 7 dias.
+# parcial-simulacion
